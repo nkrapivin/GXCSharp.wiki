@@ -87,5 +87,13 @@ If the return value of the task was not `null`, congrats, you have authenticated
 
 This class is responsible for communication with the GXC Api itself, it has a copy of the authentication data as a private property so no file storage will be used.
 
-TODO: finish this
+Okay so there are only three methods for now:
+
+```cs
+public async Task<CGXCResult<CGXCData<CGXCGame>>> UploadGame(Guid gameid, Stream zipstream);
+public async Task<CGXCResult<CGXCData<CGXCGame>>> CreateGame(string lang, string gameName);
+public async Task<CGXCResult<CGXCData<CGXCGame[]>>> ListGames();
+```
+
+TODO: later.
 
