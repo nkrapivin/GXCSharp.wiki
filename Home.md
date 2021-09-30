@@ -6,7 +6,7 @@ Every class in this library is implemented under the `GXCSharp` namespace, ok?
 
 (almost) every action in this library is an asynchronous C# task.
 
-Okay so you start by implementing `IGXCFileStorage` interface and the `DOpenUrl` delegate.
+Okay so you start by implementing `IGXCFileStorage` interface and the `DGXCOpenUrl` delegate.
 
 ## IGXCFileStorage
 
@@ -39,7 +39,7 @@ You are responsible for proper encryption and decryption of data, on failure, yo
 
 If the `value` argument is `null`, it means you have to reset/delete that property from your storage.
 
-## DOpenUrl
+## DGXCOpenUrl
 
 This delegate must open some kind of browser window with an OAuth URL. It's required to implement this delegate for proper authentication flow.
 
@@ -54,7 +54,7 @@ You are NOT allowed to edit the url argument IN ANY WAY, as that may cause authe
 /// A delegate whose sole purpose is to open a URL so the httplistener can catch up.
 /// </summary>
 /// <param name="urlToOpen">URL to open, is never null.</param>
-public delegate void DOpenUrl(string urlToOpen);
+public delegate void DGXCOpenUrl(string urlToOpen);
 ```
 
 ## CGXCAuthenticator
